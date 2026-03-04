@@ -1,0 +1,7 @@
+{
+  "name": "esencialu- Digital Soul2",
+  "description": "La extensión digital de Lucía Gonzalez. Más humana, más real, más auténtica. Conectada a Rodri para evolucionar.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
